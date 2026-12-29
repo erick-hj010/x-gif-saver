@@ -29,3 +29,14 @@ python3 xgif.py <帖子链接或ID> [输出目录] [--hd]
 帖子链接模式走 X syndication 接口，部分数据中心出口会被 403 拦；直链模式不受影响。智能体代存时取直链走浏览器只读打开帖子。
 
 原创，MIT。
+
+## 配套：gif-maker（自己制作 GIF）
+
+`gif-maker/` 是配套技能：图片序列合成、视频截段转 GIF、单图弹跳、底部文字交替跳（跨年 6/7 式），表情档同样压到 ≤950KB。
+
+```bash
+python3 gif-maker/gifmaker.py frames <图片目录> out.gif --emoji
+python3 gif-maker/gifmaker.py video <视频> out.gif --start 0 --dur 3 --emoji
+python3 gif-maker/gifmaker.py bounce <图片> out.gif
+python3 gif-maker/gifmaker.py swap <图片> 2026 2027 out.gif
+```
