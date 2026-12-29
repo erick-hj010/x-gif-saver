@@ -1,9 +1,9 @@
 ---
 name: gif-maker
-description: 制作 GIF 动图：图片序列合成、视频截段转 GIF、单图弹跳、底部文字交替跳（跨年 6/7 式），表情档压到 950KB 内。主人要做 GIF/动图/表情包、跨年节日 GIF、把图或视频做成动图时用（制作GIF、做动图、表情包制作、gif maker）。与 x-gif-saver 配套：那个保存 X 上的，这个自己做。
+description: 制作 GIF 动图：图片序列合成、视频截段转 GIF、单图弹跳、底部文字交替跳（跨年 6/7 式），表情档压到 950KB 内。用户要做 GIF/动图/表情包、跨年节日 GIF、把图或视频做成动图时用（制作GIF、做动图、表情包制作、gif maker）。与 x-gif-saver 配套：那个保存 X 上的，这个自己做。
 ---
 
-# 制作 GIF（晚晴原创，2026-12-29 主人令与 x-gif-saver 配套）
+# 制作 GIF（原创，与 x-gif-saver 配套）
 
 ## 四种做法
 1. 图片序列合成：`python3 gifmaker.py frames <图片目录或通配> [输出.gif] [--fps 12] [--width 480] [--emoji]`

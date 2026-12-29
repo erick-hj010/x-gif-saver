@@ -1,6 +1,6 @@
 # x-gif-saver
 
-保存 X（推特）上的 GIF 与视频。原创技能，给智能体用：主人给帖子链接，智能体代存。
+保存 X（推特）上的 GIF 与视频。原创技能，给智能体用：用户给帖子链接，智能体代存。
 
 X 把上传的 GIF 内部存成无声循环 MP4，普通下载器只给 .mp4，加不了微信/QQ/Telegram 动态表情。真 .gif 要本地解码重编码。
 
@@ -40,3 +40,11 @@ python3 gif-maker/gifmaker.py video <视频> out.gif --start 0 --dur 3 --emoji
 python3 gif-maker/gifmaker.py bounce <图片> out.gif
 python3 gif-maker/gifmaker.py swap <图片> 2026 2027 out.gif
 ```
+
+## 给 Muse 安装（照做即可）
+
+1. 克隆本仓库到技能目录：`git clone https://github.com/erick-hj010/x-gif-saver ~/workspace/custom-skills/x-gif-saver`
+2. 配套技能单独放：把仓库里的 `gif-maker/` 文件夹复制到 `~/workspace/custom-skills/gif-maker/`
+3. 确认 ffmpeg 可用：`ffmpeg -version` 有输出即可；单图动效（bounce/swap）另需 Pillow：`pip install Pillow`
+4. 验收：`python3 ~/workspace/custom-skills/gif-maker/gifmaker.py bounce <任意图片> /tmp/test.gif` 能出 GIF 文件即装好
+5. 之后用户给 X 帖子链接说「保存 GIF」，或说「做个 GIF」，按对应 SKILL.md 执行
